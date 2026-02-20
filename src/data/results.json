@@ -1,0 +1,26 @@
+[
+    {
+      "name": "Aman",
+      "Math": 85,
+      "Physics": 78,
+      "Chemistry": 90
+    },
+    {
+      "name": "Riya",
+      "Math": 45,
+      "Physics": 50,
+      "Chemistry": 60
+    },
+    {
+      "name": "Arjun",
+      "Math": 72,
+      "Physics": 88,
+      "Chemistry": 75
+    },
+    {
+      "name": "Sneha",
+      "Math": 30,
+      "Physics": 40,
+      "Chemistry": 35
+    }
+  ]

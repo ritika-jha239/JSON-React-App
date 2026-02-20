@@ -1,0 +1,10 @@
+[
+    { "username": "faculty1", "password": "fac123", "role": "faculty" },
+    { "username": "faculty2", "password": "fac456", "role": "faculty" },
+  
+    { "username": "hod1", "password": "hod123", "role": "hod" },
+    { "username": "hod2", "password": "hod456", "role": "hod" },
+  
+    { "username": "student1", "password": "stu123", "role": "student" },
+    { "username": "student2", "password": "stu456", "role": "student" }
+  ]
